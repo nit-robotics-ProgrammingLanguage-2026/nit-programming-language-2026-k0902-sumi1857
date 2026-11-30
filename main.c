@@ -6,6 +6,8 @@ int main(void)
 {
     int i;
     int data[NUM];
+    int sum = 0;
+    double avg;
     /* TODO: 10個の整数を読み込み、平均値を計算して %.2f で表示 */
     scanf("%d",&data[0]);
     sum+=data[0];
